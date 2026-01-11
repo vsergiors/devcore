@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>DevCore Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="window">
+  <div class="titlebar">
+    <div class="dot red"></div>
+    <div class="dot yellow"></div>
+    <div class="dot green"></div>
+  </div>
+
+  <div class="content">
+    <h2>Crear pedido</h2>
+    <div id="orderResult" class="order-display" style="display:none;">
+  <p>Tu ID generado:</p>
+  <pre id="orderCode"></pre>
+  <button id="copyBtn">Copiar ID</button>
+</div>
+
+
+    <form id="orderForm">
+      <input type="text" id="username" placeholder="Usuario de Discord" required>
+      <input type="email" id="gmail" placeholder="Gmail" required>
+
+      <select id="producto" required>
+        <option value="">Producto</option>
+        <option value="Servidor Minecraft">Servidor Minecraft</option>
+        <option value="Servidor Discord">Servidor Discord</option>
+        <option value="Web HTML/CSS/JS">Web HTML/CSS/JS</option>
+        <option value="Bot Discord">Bot Discord</option>
+      </select>
+
+      <select id="pago" required>
+        <option value="">Método de pago</option>
+        <option value="PayPal">PayPal</option>
+        <option value="Stripe">Stripe</option>
+      </select>
+
+      <button type="submit">Generar ID</button>
+    </form>
+  </div>
+</div>
+
+<script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+   emailjs.init("TwNabsgxvZcHDTGZ-"); // tu Public Key
+</script>
+<script src="app.js"></script>
+
+</body>
+</html>
